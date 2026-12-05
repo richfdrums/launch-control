@@ -37,7 +37,7 @@ Following stem-studio's pattern (`appleshared/Theme.swift`): a `ThemeID` enum, a
 
 - SwiftUI, iOS 17+, CoreLocation (`kCLLocationAccuracyBestForNavigation`, `.automotiveNavigation`), CoreMotion, AVSpeechSynthesizer.
 - `Base.xcconfig` plus a git-ignored `Local.xcconfig` for the signing team and bundle id prefix, as in stem-studio.
-- Installed with a free Apple ID via an `./iphone-install` script (like stem-studio's `ipad-install`). It has to be re-run every 7 days.
+- Installed via an `./iphone-install` script (like stem-studio's `ipad-install`). Signed with a paid Apple Developer Program team, it has to be re-run once a year (every 7 days with a free Apple ID).
 - Unit tests feed recorded and synthetic runs through the timing math.
 
 ## Build order

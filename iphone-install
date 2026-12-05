@@ -1,6 +1,6 @@
 #!/bin/sh
-# Builds Launch Control for a physical iPhone and installs + launches it there. Run it again every
-# 7 days while the app is signed with the free Personal Team.
+# Builds Launch Control for a physical iPhone and installs + launches it there. Run it again once
+# a year while the app is signed with the paid Developer Program team (every 7 days on a free one).
 #
 # Usage: ./iphone-install [device name or identifier]
 #   With no argument, uses the one paired physical iPhone (errors if there are zero or several).

@@ -24,9 +24,8 @@ struct HUDView: View {
                 Readout(text: speedText(location.mph))
                     .containerRelativeFrame(.horizontal) { w, _ in (w - 32) / 3 }
                     .frame(maxHeight: 140)
-                // Only the number shows. These hold the space the "MPH" label and the heading had,
-                // so the number stays where it was.
-                Text("MPH").font(p.font(14)).hidden()
+                Text("MPH").font(p.font(14)).tracking(8).foregroundStyle(p.dim)
+                // Holds the space the heading had, so the number stays where it was.
                 Text("N").font(p.font(20)).padding(.top, 12).hidden()
             }
             .padding()
